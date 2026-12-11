@@ -2,7 +2,7 @@
 
 * **Öğrenci Adı Soyadı:** Timur Abdurashidov
 * **Öğrenci Numarası:** 260411193
-* **Seçilen Senaryo:** Senaryo B (Öğrenci Not Değerlandirmesi)
+* **Seçilen Senaryo:** Senaryo B (Öğrenci Not Değerlendirmesi)
 
 ## 1. Problem Tanımı ve Süreç
 
