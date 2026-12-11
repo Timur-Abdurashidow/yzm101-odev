@@ -32,7 +32,7 @@ BİTİR
 
 ## 3. Akış Şeması (Flowchart)
 
-![Akış Şeması](assets/flowchart.png)
+<img src="assets/flowchart.png" alt="Akış Şeması" width="420">
 
 ## 4. Kullanılan Araçlar ve Karşılaşılan Zorluklar
 
